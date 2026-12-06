@@ -1,0 +1,8 @@
+eureka:
+  client:
+    service-url:
+      # Usa localhost por defecto en desarrollo local, o la variable EUREKA_URL en Docker
+      defaultZone: ${EUREKA_URL:http://localhost:8761/eureka/}
+  instance:
+    # Clave para que Docker registre la IP interna del contenedor y no el ID aleatorio
+    prefer-ip-address: true

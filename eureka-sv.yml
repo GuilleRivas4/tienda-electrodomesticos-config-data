@@ -1,0 +1,10 @@
+server:
+  port: 8761
+
+eureka:
+  client:
+    # Evita que Eureka intente registrarse a sí mismo o descargar registros de otro servidor
+    register-with-eureka: false
+    fetch-registry: false
+    service-url:
+      defaultZone: http://${eureka.instance.hostname:localhost}:${server.port}/eureka/
