@@ -22,4 +22,4 @@ Por buenas prácticas de seguridad, este repositorio **no almacena contraseñas 
 ## 🔗 Repositorio principal del proyecto
 
 El código fuente de los microservicios, los `Dockerfile` y la orquestación con Docker Compose se encuentran en el repositorio principal:
- *https://github.com/GuilleRivas4/tienda-electrodomesticos.git*
+ *https://github.com/GuilleRivas4/tienda-electrodomesticos*
